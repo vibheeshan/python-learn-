@@ -1,4 +1,3 @@
-
 # 1. Create a list
 a = [10, 20, 30, 40, 50]
 print("List:", a)
@@ -43,14 +42,31 @@ print("Reversed:", a)
 # 12. Check element
 print("Is 20 present?", 20 in a)
 
-# 13. Print using loop
+# 13. Find index and count
+print("Index of 20:", a.index(20))
+print("Count of 20:", a.count(20))
+
+# 14. Slicing
+print("Slice (first 3):", a[:3])
+
+# 15. Copy list
+b = a.copy()
+b.append(99)
+print("Original:", a)
+print("Copy:", b)
+
+# 16. List comprehension
+squares = [x * x for x in a]
+print("Squares:", squares)
+
+# 17. Print using loop
 print("List elements:")
 for i in a:
     print(i)
 
-# 14. Sum of elements
+# 18. Sum of elements
 print("Sum:", sum(a))
 
-# 15. Clear list
+# 19. Clear list
 a.clear()
 print("After clear:", a)
